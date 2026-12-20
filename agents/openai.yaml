@@ -1,0 +1,4 @@
+interface:
+  display_name: "Overnight (수강생 · 디자이너용)"
+  short_description: "자리 비우기 전 5줄 합의 · 안전 범위 잠금 · 사실/추정 구분 · 아침 5칸 보고"
+  default_prompt: "$overnight 지금 과제·업무를 안전하게 맡길 수 있게 범위·허용 선·아침에 열어 볼 결과물만 빠르게 합의하고 시작해 줘."
